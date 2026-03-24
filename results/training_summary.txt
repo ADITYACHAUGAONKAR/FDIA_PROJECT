@@ -1,0 +1,76 @@
+============================================================
+  FDIA Detection — Training Summary Report
+  Project EE-327  |  3rd Year Electrical Engineering
+============================================================
+
+Model: Random Forest
+  Test Accuracy  : 100.00%
+  ROC-AUC Score  : 1.0000
+  CV Accuracy    : 100.00% ± 0.00%
+
+  Classification Report:
+              precision    recall  f1-score   support
+
+      Normal       1.00      1.00      1.00       800
+ FDIA Attack       1.00      1.00      1.00       800
+
+    accuracy                           1.00      1600
+   macro avg       1.00      1.00      1.00      1600
+weighted avg       1.00      1.00      1.00      1600
+
+------------------------------------------------------------
+
+Model: Gradient Boosting
+  Test Accuracy  : 99.81%
+  ROC-AUC Score  : 1.0000
+  CV Accuracy    : 99.73% ± 0.15%
+
+  Classification Report:
+              precision    recall  f1-score   support
+
+      Normal       1.00      1.00      1.00       800
+ FDIA Attack       1.00      1.00      1.00       800
+
+    accuracy                           1.00      1600
+   macro avg       1.00      1.00      1.00      1600
+weighted avg       1.00      1.00      1.00      1600
+
+------------------------------------------------------------
+
+Model: SVM (RBF)
+  Test Accuracy  : 100.00%
+  ROC-AUC Score  : 1.0000
+  CV Accuracy    : 100.00% ± 0.00%
+
+  Classification Report:
+              precision    recall  f1-score   support
+
+      Normal       1.00      1.00      1.00       800
+ FDIA Attack       1.00      1.00      1.00       800
+
+    accuracy                           1.00      1600
+   macro avg       1.00      1.00      1.00      1600
+weighted avg       1.00      1.00      1.00      1600
+
+------------------------------------------------------------
+
+Model: Logistic Regression
+  Test Accuracy  : 100.00%
+  ROC-AUC Score  : 1.0000
+  CV Accuracy    : 99.91% ± 0.09%
+
+  Classification Report:
+              precision    recall  f1-score   support
+
+      Normal       1.00      1.00      1.00       800
+ FDIA Attack       1.00      1.00      1.00       800
+
+    accuracy                           1.00      1600
+   macro avg       1.00      1.00      1.00      1600
+weighted avg       1.00      1.00      1.00      1600
+
+------------------------------------------------------------
+
+
+★ Best Model Selected: Random Forest
+  Accuracy: 100.00%

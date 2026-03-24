@@ -1,0 +1,13 @@
+predicted_label,prediction,attack_prob_%,true_label,correct
+1,FDIA Attack,77.5,0,False
+1,FDIA Attack,85.5,0,False
+1,FDIA Attack,74.5,0,False
+1,FDIA Attack,87.5,0,False
+1,FDIA Attack,81.5,0,False
+1,FDIA Attack,84.5,0,False
+1,FDIA Attack,94.5,0,False
+1,FDIA Attack,93.0,0,False
+1,FDIA Attack,94.0,1,True
+1,FDIA Attack,94.0,1,True
+1,FDIA Attack,94.0,1,True
+1,FDIA Attack,94.0,1,True
